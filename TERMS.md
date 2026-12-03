@@ -7,7 +7,7 @@ the Software.
 
 ## 1. Licence
 
-The Software is licensed under the MIT Licence, in the [LICENSE](LICENSE)
+The Software is licensed under the CC BY-NC 4.0 licence, in the [LICENSE](LICENSE)
 file. If anything here disagrees with the LICENSE file, the LICENSE file
 governs.
 

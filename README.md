@@ -10,7 +10,7 @@ _Native UIKit, no server, no account_
 ![armv7](https://img.shields.io/badge/armv7-a51d17?style=for-the-badge)
 ![Objective-C](https://img.shields.io/badge/objective--c-ef4a3f?style=for-the-badge)
 ![Cydia](https://img.shields.io/badge/cydia-6d83a2?style=for-the-badge)
-[![MIT licence](https://img.shields.io/badge/mit_licence-3a3f47?style=for-the-badge)](LICENSE)
+[![CC BY-NC licence](https://img.shields.io/badge/cc_by--nc_licence-3a3f47?style=for-the-badge)](LICENSE)
 [![Release](https://img.shields.io/github/v/release/Stiven-Gjekaj/RetroTube?style=for-the-badge&label=release&color=16181c)](https://github.com/Stiven-Gjekaj/RetroTube/releases/latest)
 [![Ko-fi](https://img.shields.io/badge/ko--fi-support_this_project-f26a1b?style=for-the-badge&logo=ko-fi&logoColor=ffffff)](https://ko-fi.com/stivengjekaj)
 
@@ -154,5 +154,5 @@ If you find RetroTube useful, you can support its development here.
 
 ## Licence
 
-MIT. See [LICENSE](LICENSE). RetroTube is not made by YouTube or Google, and
+CC BY-NC 4.0. You can fork, change, and share it with credit, but not for a commercial purpose. See [LICENSE](LICENSE). RetroTube is not made by YouTube or Google, and
 they do not support it. See [TERMS.md](TERMS.md).
